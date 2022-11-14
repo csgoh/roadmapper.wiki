@@ -3,4 +3,4 @@
 [Usage Documentation](https://github.com/csgoh/roadmap-generator/wiki/Usage-Documentation)<br>
 [Change Logs](https://github.com/csgoh/roadmap-generator/wiki/Change-Logs)<br>
 [Author](https://github.com/csgoh/roadmap-generator/wiki/Author)<br>
-[Licence](https://github.com/csgoh/roadmap-generator/wiki/licence)<br>
+[Licence](https://github.com/csgoh/roadmap-generator/wiki/Licence)<br>
