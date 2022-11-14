@@ -1,0 +1,8 @@
+## 0.1.0-beta3 : Coming soon
+* Fix Roadmap.draw() error when set_footer() method has not been called.
+
+## 0.1.0-beta2 : 2022-11-14
+* Fix distribution package error
+
+## 0.1.0-beta2 : 2022-11-14
+* Initial beta release
