@@ -4,5 +4,5 @@
 ## 0.1.0-beta2 : 2022-11-14
 * Fix distribution package error
 
-## 0.1.0-beta2 : 2022-11-14
+## 0.1.0-beta1 : 2022-11-14
 * Initial beta release
