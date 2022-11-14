@@ -4,8 +4,11 @@ Roadmap Generator is a python library used to generate graphical roadmap using p
 
 Features:
 * Supports roadmap with different timeline (weekly, monthly, quarterly, half-year and yearly)
-* Timeline date range is configurable
-* 
+* Configurable Timeline date range
+* Roadmap activities/tasks can be grouped under one "Group" section
+* Configurable font, font size, font colour and fill colour for all elements (title, timeline, group, tasks, milestone, footer) of the roadmap
+* Generated roadmap is saved as .PNG file
+
 ## Sample Code
 ```python
 from generator.roadmap import Roadmap
