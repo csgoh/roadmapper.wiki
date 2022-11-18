@@ -52,7 +52,7 @@ my_roadmap.set_timeline(mode=TimelineMode.MONTHLY, start="2022-11-14", number_of
 ### Step 4: Add group and task(s) to the roadmap
 ```python
 group = my_roadmap.add_group("Development")
-task = group.add_task("Activity 1", "2022-12-01", "2023-02-10") 
+group.add_task("Activity 1", "2022-12-01", "2023-02-10") 
 ```
 You can add more tasks by calling add_task() method multiple time.
 ```python
