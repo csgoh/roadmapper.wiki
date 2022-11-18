@@ -10,6 +10,7 @@ Features:
 * Generated roadmap is saved as .PNG file
 
 ## Sample Code
+You can create a graphical roadmap with just a few lines of code.
 ```python
 from roadmapper.roadmap import Roadmap
 from roadmapper.timelinemode import TimelineMode
