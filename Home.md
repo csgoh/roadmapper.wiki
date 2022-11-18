@@ -11,8 +11,8 @@ Features:
 
 ## Sample Code
 ```python
-from generator.roadmap import Roadmap
-from generator.timelinemode import TimelineMode
+from roadmapper.roadmap import Roadmap
+from roadmapper.timelinemode import TimelineMode
 
 my_roadmap = Roadmap(width=500, height=300)
 my_roadmap.set_title("My Roadmap")
