@@ -98,5 +98,27 @@ my_roadmap.draw()
 ```python
 my_roadmap.save("my_roadmap.png")
 ```
-## Output
+### Output
 ![my_roadmap.png](https://github.com/csgoh/roadmapper/blob/main/images/my_roadmap.png)
+
+## How to display multiple tasks or activities on the same line?
+To display tasks on the same line as other tasks, call add_parallel_task() method as shown below.
+```python
+group = my_roadmap.add_group("Core Features")
+task = group.add_task("Feature 1", "2022-12-01", "2023-02-10")
+task.add_parallel_task("Feature 2", "2023-03-01", "2023-04-30")
+```
+<img src="https://github.com/csgoh/roadmapper/blob/main/images/parallel.png" width="550">
+
+Remember to use 'task' instance returned from add_task() method to invoke add_parallel_task() method. The code example basically shows "Feature 2" on the same parallel line as "Feature 1"
+
+## How to display milestone on tasks?
+To display a milestone on task. call add_milestone() method.
+```python
+task = group.add_task("Feature 4", "2023-01-21", "2023-05-30")
+task.add_milestone("Milestone 1", "2023-05-31")
+```
+
+<img src="https://github.com/csgoh/roadmapper/blob/main/images/milestone.png" width="550">
+
+Remember to use 'task' instance returned from add_task() method to invoke add_milestone() method. The code example shows a milestone on 31 May 2023 with the label "Milestone 1"
