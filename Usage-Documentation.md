@@ -59,7 +59,12 @@ my_roadmap.set_timeline(
     fill_colour="Ligthgrey")
 ```
 font_colour and fill_colour support web colour name (e.g. Red) or hex code (e.g. #FF0000)
-
+Supported TimelineMode includes:
+* TimelineMode.WEEKLY
+* TimelineMode.MONTHLY (default)
+* TimelineMode.QUARTERLY
+* TimelineMode.HALF_YEAR
+* TimelineMode.YEARLY
 <br/>
 
 ### Step 4: Add group and task(s) to the roadmap
