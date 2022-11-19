@@ -98,3 +98,5 @@ my_roadmap.draw()
 ```python
 my_roadmap.save("my_roadmap.png")
 ```
+## Output
+![my_roadmap.png](https://github.com/csgoh/roadmapper/blob/main/images/my_roadmap.png)
