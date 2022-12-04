@@ -1,4 +1,4 @@
-## 0.1.1 Release : Coming Soon
+## 0.1.1 Release : Coming Soon :fire:
 * Added colour themes support
 * Ability to change timeline from actual date to non-specific timeline like Year 1, Year 2, Month 1, Month 2, etc.
 * Fix defects
