@@ -1,3 +1,8 @@
+## 0.1.1 Release : Coming Soon
+* Added colour themes support
+* Ability to change timeline from actual date to non-specific timeline like Year 1, Year 2, Month 1, Month 2, etc.
+* Fix defects
+
 ## 0.1.0-beta3 : 2022-11-18
 * Fixed Roadmap.draw() error when set_footer() method has not been called.
 * Added Roadmap.__version__ to show the library version.
