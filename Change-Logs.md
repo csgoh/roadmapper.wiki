@@ -1,8 +1,8 @@
 ## 0.1.1 Release : Coming Soon :fire:
 * Added colour themes support
-* Ability to change timeline from actual date to non-specific timeline like Year 1, Year 2, Month 1, Month 2, etc.
-* Ability to show current date marker on the roadmap
-* Fix defects
+* Added the ability to change timeline from actual date to non-specific timeline like Year 1, Year 2, Month 1, Month 2, etc.
+* Added the ability to show current date marker on the roadmap
+* Fixed defects
 
 ## 0.1.0-beta3 : 2022-11-18
 * Fixed Roadmap.draw() error when set_footer() method has not been called.
