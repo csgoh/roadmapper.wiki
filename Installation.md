@@ -23,7 +23,7 @@ Roadmapper has been tested on the following OSes:
 * MacOS Ventura 13.0.1
 
 
-### Common installation error on Linux
+### Common installation error on Linux or MacOS
 The following are common pycairo related problem when installing roadmapper on Linux machine:
 ```bash
 Collecting pycairo
@@ -61,8 +61,13 @@ Building wheels for collected packages: pycairo
 Failed to build pycairo
 ERROR: Could not build wheels for pycairo, which is required to install pyproject.toml-based projects
 ```
-To resolve this, install the pycairo library dependencies first as below:
+To resolve this on Ubuntu, install the pycairo library dependencies first as below:
 ```bash
 $ sudo apt update
 $ sudo apt install libcairo2-dev pkg-config python3-dev
 ```
+To resolve this on MacOS, install the pycairo library dependencies first as below:
+```zsh
+$ brew install cairo pkg-config
+```
+Once you have installed the dependencies, you are good to install roadmapper.
