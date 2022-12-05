@@ -16,6 +16,12 @@ from roadmapper.roadmap import Roadmap
 Roadmap.__version__
 'v0.1.1'
 ```
+### 
+Roadmapper has been tested on the following OSes:
+* Windows 11
+* Ubuntu 18.01
+* MacOS
+
 
 ### Common installation error on Linux
 The following are common pycairo related problem when installing roadmapper on Linux machine:
