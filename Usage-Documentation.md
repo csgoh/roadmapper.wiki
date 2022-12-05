@@ -29,6 +29,12 @@ from roadmapper.timelinemode import TimelineMode
 my_roadmap = Roadmap(width=500, height=300)
 ```
 In the Roadmap constructor method, specify the roadmap canvas size. The measurement is in pixel.
+Optionally, you could also specify:
+* colour_theme : There are currently five colour scheme to choose from, namely: DEFAULT, GREYWOOF, ORANGEPEEL, GREENTURTLE, BLUEMOUNTAIN. Setting colour at component level will over the colour theme settings.
+* show_marker : Set the current date ("Now") marker on or off on the roadmap.
+```python
+my_roadmap = Roadmap(width=500, height=300, colour_theme="BLUEMOUNTAIN", show_marker=True)
+```
 
 <br/>
 
@@ -53,6 +59,7 @@ my_roadmap.set_timeline(
     mode=TimelineMode.MONTHLY, 
     start="2022-11-14", 
     number_of_items=6, 
+    show_generic_dates=False
     font="Arial", 
     font_size=10, 
     font_colour="Black", 
@@ -65,6 +72,8 @@ Supported TimelineMode includes:
 * TimelineMode.QUARTERLY
 * TimelineMode.HALF_YEAR
 * TimelineMode.YEARLY
+
+Set show_generic_dates to True if you want to display generic non specific dates like Month 1, Month 2, etc instead of actual date like February 2023
 <br/>
 
 ### Step 4: Add group and task(s) to the roadmap
