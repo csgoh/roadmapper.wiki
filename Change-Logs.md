@@ -1,7 +1,9 @@
 ## v0.1.2 : Coming Soon! :fire:
-* Span group text to multiple line
-* Ability to add sub title text
-* Ability to add logo picture.
+* Ability to add subtitle text
+* Display vertical grey lines for timelines
+* Display year on top of the timeline
+* Update "Now" marker to ▼ 
+* Auto size surface height
 
 ## v0.1.1 : 2022-12-05
 * Added colour themes support.
