@@ -4,6 +4,7 @@
 * Display year on top of the timeline
 * Update "Now" marker to ▼ 
 * Auto size surface height
+* Fix defects 
 
 ## v0.1.1 : 2022-12-05
 * Added colour themes support.
