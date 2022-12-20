@@ -6,7 +6,7 @@
 
 
 
-## v0.2.0 : Coming Soon! :fire:
+## v0.2.0 : Coming Soon in Dec! :fire:
 * Replace problematic pycairo with Pillow library
 * Ability to add subtitle text
 * Display vertical grey lines for timelines
