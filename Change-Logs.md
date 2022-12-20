@@ -3,7 +3,9 @@
 * Ability to add image as company logo
 * Ability to add custom images to decorate the roadmap
 * Graphical User Interface for non-technical users
-
+* Ability to milestones without task
+* Option to display task as rounded box 
+* Show first day of week instead of W1, W2, etc.
 
 
 ## v0.2.0 : Coming Soon in Dec! :fire:
