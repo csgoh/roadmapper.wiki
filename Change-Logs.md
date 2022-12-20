@@ -1,3 +1,11 @@
+## Future Enhancements 💡 
+* Unicode, multilingual support
+* Ability to add image as company logo
+* Ability to add custom images to decorate the roadmap
+* Graphical User Interface for non-technical users
+
+
+
 ## v0.2.0 : Coming Soon! :fire:
 * Replace problematic pycairo with Pillow library
 * Ability to add subtitle text
