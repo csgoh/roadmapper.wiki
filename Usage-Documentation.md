@@ -43,7 +43,7 @@ my_roadmap = Roadmap(width=500, height=300, colour_theme="BLUEMOUNTAIN", show_ma
 my_roadmap.set_title("My Roadmap")
 my_roadmap.set_timeline(mode=TimelineMode.MONTHLY, start="2022-11-14", number_of_items=6)
 ```
-Call set_title() method to specify the text to be displayed as title. You can specify font, font size, and font colour if you want to change the style.
+Call `set_title()` method to specify the text to be displayed as title. You can specify font, font size, and font colour if you want to change the style.
 ```python
 my_roadmap.set_title(
     text="My Roadmap", 
@@ -52,7 +52,7 @@ my_roadmap.set_title(
     font_colour="Black")
 ```
 
-Call set_timeline() method to configure the roadmap timeline. The timeline changes depending on the mode, start date and number of items to be display on the canvas. Additional parameters can be passed in to configure the font, font size, font colour and fill colour.
+Call `set_timeline()` method to configure the roadmap timeline. The timeline changes depending on the mode, start date and number of items to be display on the canvas. Additional parameters can be passed in to configure the font, font size, font colour and fill colour.
 
 Please note that roadmapper uses uses ISO 8601 standard for date representation. All dates must be entered in "YYYY-MM-DD" format.
 
@@ -75,7 +75,7 @@ Supported TimelineMode includes:
 * TimelineMode.HALF_YEAR
 * TimelineMode.YEARLY
 
-Set show_generic_dates to True if you want to display generic non specific dates like Month 1, Month 2, etc instead of actual date like February 2023
+Set `show_generic_dates` to True if you want to display generic non specific dates like Month 1, Month 2, etc instead of actual date like February 2023
 <br/>
 
 ### Step 4: Add group and task(s) to the roadmap
@@ -113,7 +113,7 @@ my_roadmap.save("my_roadmap.png")
 ![my_roadmap.png](https://github.com/csgoh/roadmapper/blob/main/images/my_roadmap.png)
 
 ## How to display multiple tasks or activities on the same line?
-To display tasks on the same line as other tasks, call add_parallel_task() method as shown below.
+To display tasks on the same line as other tasks, call `add_parallel_task()` method as shown below.
 ```python
 group = my_roadmap.add_group("Core Features")
 task = group.add_task("Feature 1", "2022-12-01", "2023-02-10")
@@ -121,7 +121,7 @@ task.add_parallel_task("Feature 2", "2023-03-01", "2023-04-30")
 ```
 <img src="https://github.com/csgoh/roadmapper/blob/main/images/parallel.png" width="550">
 
-Remember to use 'task' instance returned from add_task() method to invoke add_parallel_task() method. The code example basically shows "Feature 2" on the same parallel line as "Feature 1"
+Remember to use `task` instance returned from `add_task()` method to invoke `add_parallel_task()` method. The code example basically shows "Feature 2" on the same parallel line as "Feature 1"
 
 ## How to display milestone on tasks?
 To display a milestone on task. call add_milestone() method.
@@ -135,7 +135,7 @@ task.add_milestone("Milestone 1", "2023-05-31")
 Remember to use 'task' instance returned from add_task() method to invoke add_milestone() method. The code example shows a milestone on 31 May 2023 with the label "Milestone 1"
 
 ## How to show generic dates instead of actual date?
-To show generic date such as 'Month 1, Month 2, etc", add "show_generic_dates=True" to the set_timeline() method parameters.
+To show generic date such as 'Month 1, Month 2, etc", add `show_generic_dates=True` to the set_timeline() method parameters.
 ```python
 my_roadmap.set_timeline(
     mode=TimelineMode.MONTHLY, 
@@ -146,7 +146,7 @@ my_roadmap.set_timeline(
 ```
 
 ## How to show current date marker 🔽?
-To display the current date marker, add "show_marker=True" to the Roadmap() constructor parameters.
+To display the current date marker, add `show_marker=True` to the Roadmap() constructor parameters.
 ```python
 my_roadmap = Roadmap(4100, 2000, show_marker=True)
 ```
@@ -166,13 +166,14 @@ There are five colour themes added into version 0.2.2:
 See the [sample roadmap in the gallery](https://github.com/csgoh/roadmapper/wiki/Gallery#roadmap-with-default-colour-theme)
 
 ## How to add sub title to the roadmap?
-To add sub title beneath the main title, just call the "set_subtitle()" method.
+To add sub title beneath the main title, just call the `set_subtitle()` method.
 ```python
     my_roadmap.set_title("ROADMAP EXAMPLE 2022/2023")
     my_roadmap.set_subtitle("This is a subtitle")
-``
+```
+
 ## How to let roadmapper auto adjust roadmap height?
-To let roadmapper to automatically resize the height, add "auto_height=True" to the Roadmap constructor parameters.
+To let roadmapper to automatically resize the height, add `auto_height=True` to the Roadmap constructor parameters.
 ```python
 my roadmap = Roadmap(
         1200,
