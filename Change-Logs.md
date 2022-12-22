@@ -8,7 +8,7 @@
 * Show first day of week instead of W1, W2, etc.
 
 
-## v0.2.0 : Coming Soon in Dec! :fire:
+## v0.2.2 : Coming Soon in Dec! :fire:
 * Replace problematic pycairo with Pillow library
 * Ability to add subtitle text
 * Display vertical grey lines for timelines
