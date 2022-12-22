@@ -14,7 +14,7 @@ To verify that the installation works run the following Python code:
 ```python
 from roadmapper.roadmap import Roadmap
 Roadmap.__version__
-'v0.1.1'
+'v0.2.2'
 ```
 ### 
 Roadmapper has been tested on the following OSes:
