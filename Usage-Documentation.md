@@ -163,7 +163,7 @@ There are five colour themes added into version 0.2.2:
 * "ORANGEPEEL"
 * "GREYWOOF"
 
-See the [sample roadmap in the gallery](https://github.com/csgoh/roadmapper/wiki/Gallery#roadmap-with-default-colour-theme)
+See the [sample roadmaps in the gallery](https://github.com/csgoh/roadmapper/wiki/Gallery#roadmap-with-default-colour-theme)
 
 ## How to add sub title to the roadmap?
 To add sub title beneath the main title, just call the `set_subtitle()` method.
