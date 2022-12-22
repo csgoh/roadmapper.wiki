@@ -133,3 +133,51 @@ task.add_milestone("Milestone 1", "2023-05-31")
 <img src="https://github.com/csgoh/roadmapper/blob/main/images/milestone.png" width="550">
 
 Remember to use 'task' instance returned from add_task() method to invoke add_milestone() method. The code example shows a milestone on 31 May 2023 with the label "Milestone 1"
+
+## How to show generic dates instead of actual date?
+To show generic date such as 'Month 1, Month 2, etc", add "show_generic_dates=True" to the set_timeline() method parameters.
+```python
+my_roadmap.set_timeline(
+    mode=TimelineMode.MONTHLY, 
+    start="2022-11-14", 
+    number_of_items=6, 
+    show_generic_dates=True
+)
+```
+
+## How to show current date marker 🔽?
+To display the current date marker, add "show_marker=True" to the Roadmap() constructor parameters.
+```python
+my_roadmap = Roadmap(4100, 2000, show_marker=True)
+```
+See the [sample roadmap in the gallery](https://github.com/csgoh/roadmapper/wiki/Gallery#roadmap-with-current-timeline-marker)
+
+## How to use the built-in colour scheme?
+```python
+my_roadmap = Roadmap(4100, 2000, colour_theme="ORANGEPEEL")
+```
+There are five colour themes added into version 0.2.2:
+* "DEFAULT"
+* "BLUEMOUNTAIN"
+* "GREENTURTLE"
+* "ORANGEPEEL"
+* "GREYWOOF"
+
+See the [sample roadmap in the gallery](https://github.com/csgoh/roadmapper/wiki/Gallery#roadmap-with-default-colour-theme)
+
+## How to add sub title to the roadmap?
+To add sub title beneath the main title, just call the "set_subtitle()" method.
+```python
+    my_roadmap.set_title("ROADMAP EXAMPLE 2022/2023")
+    my_roadmap.set_subtitle("This is a subtitle")
+``
+## How to let roadmapper auto adjust roadmap height?
+To let roadmapper to automatically resize the height, add "auto_height=True" to the Roadmap constructor parameters.
+```python
+my roadmap = Roadmap(
+        1200,
+        1400,
+        auto_height=True,
+    )
+```
+
