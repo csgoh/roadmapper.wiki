@@ -12,7 +12,7 @@
   * To configure timlien item area, use `item_font`, `item_font_size `and `item_fill_colour`
 * Provided options to change task appearance in the roadmap. Task can now be displayed rectangular or rounded rectangle or rectangle with arrow head.
 * Ability to add logo to the roadmap.
-* Fix issue with WEEKLY timeline mode
+* Fixed issue with WEEKLY timeline mode
 
 ## v0.2.2 : 2022-12-22
 * Replaced problematic pycairo with Pillow library
