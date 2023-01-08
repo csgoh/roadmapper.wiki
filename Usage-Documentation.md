@@ -32,31 +32,46 @@ my_roadmap = Roadmap(width=500, height=300)
 ```
 In the Roadmap constructor method, specify the roadmap canvas size. The measurement is in pixel.
 Optionally, you could also specify:
-* colour_theme : There are currently five colour scheme to choose from, namely: DEFAULT, GREYWOOF, ORANGEPEEL, GREENTURTLE, BLUEMOUNTAIN. Setting colour at component level will over the colour theme settings.
-* show_marker : Set the current date ("Now") marker on or off on the roadmap.
+* `auto_height`: Option to let roadmapper to automatically resize the height of the generated roadmap image. Default is set to `True`
+* `colour_theme`: There are currently five colour scheme to choose from, namely: DEFAULT, GREYWOOF, ORANGEPEEL, GREENTURTLE, BLUEMOUNTAIN. Setting colour at component level will over the colour theme settings.
+* `show_marker`: Set the current date marker on or off on the roadmap. Default is set to `True`
 ```python
 my_roadmap = Roadmap(width=500, height=300, colour_theme="BLUEMOUNTAIN", show_marker=True)
 ```
 
 <br/>
 
-### Step 3: Configure roadmap title and timeline
+### Step 3: Configure roadmap title, subtitle and timeline
 ```python
 my_roadmap.set_title("My Roadmap")
+my_roadmap.set_subtitle("Matariki Technologies Inc.")
 my_roadmap.set_timeline(mode=TimelineMode.MONTHLY, start="2022-11-14", number_of_items=6)
 ```
-Call `set_title()` method to specify the text to be displayed as title. You can specify font, font size, and font colour if you want to change the style.
+Call `set_title()` method to specify the text to be displayed as title. Optionally, you can specify font, font size, and font colour if you want to change the style.<br/>
+
 ```python
 my_roadmap.set_title(
     text="My Roadmap", 
     font="Arial", 
     font_size=18, 
-    font_colour="Black")
+    font_colour="Black",
+)
+```
+Call `set_subtitle()` method to specify the text to be display as subtitle. Optionally, you can specify font, font size, and font colour if you want to change the style.<br/>
+``` python
+my_roadmap.set_subtitle(
+    "Matariki Technologies Inc.",
+    font="Arial", 
+    font_size=12, 
+    font_colour="Black",
+)
 ```
 
 Call `set_timeline()` method to configure the roadmap timeline. The timeline changes depending on the mode, start date and number of items to be display on the canvas. Additional parameters can be passed in to configure the font, font size, font colour and fill colour.
 
-Please note that roadmapper uses uses ISO 8601 standard for date representation. All dates must be entered in "YYYY-MM-DD" format.
+Note:
+* Roadmapper uses uses ISO 8601 standard for date representation. All dates must be entered in "YYYY-MM-DD" format.
+* `font`, `font_size`, `font_colour`, `fill_colour `are depreciated in v1.0.0. To change timeline font, font size, font colour and fill colour, you have to specify the settings for both **year** and **item** separately:
 
 ```python
 my_roadmap.set_timeline(
@@ -65,11 +80,16 @@ my_roadmap.set_timeline(
     number_of_items=6, 
     show_generic_dates=False
     font="Arial", 
-    font_size=10, 
-    font_colour="Black", 
-    fill_colour="Ligthgrey")
+    year_font_size=18, 
+    year_font_colour="Black"
+    year_fill_colour="Lightblue",
+    item_font="Arial", 
+    item_font_size=18, 
+    item_font_colour="Black"
+    item_fill_colour="Lightblue"
+)
 ```
-font_colour and fill_colour support web colour name (e.g. Red) or hex code (e.g. #FF0000)
+year_font_colour, year_fill_colour, item_font_colour and item_fill_colour support web colour name (e.g. Red) or hex code (e.g. #FF0000)
 Supported TimelineMode includes:
 * TimelineMode.WEEKLY
 * TimelineMode.MONTHLY (default)
@@ -79,6 +99,7 @@ Supported TimelineMode includes:
 
 Set `show_generic_dates` to True if you want to display generic non specific dates like Month 1, Month 2, etc instead of actual date like February 2023
 <br/>
+When timeline mode is set to "TimelineMode.WEEKLY", you can also set `show_first_day_of_week` to True if you want to display first day of week instead of W1, W2, etc.
 
 ### Step 4: Add group and task(s) to the roadmap
 ```python
