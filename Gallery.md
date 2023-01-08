@@ -1,5 +1,6 @@
 ### Sample Roadmap
 ![gallery-sample-01.png](https://github.com/csgoh/roadmapper/blob/main/images/gallery/gallery-sample-01.png)
+[See the code here](https://github.com/csgoh/roadmapper/wiki/Sample-Roadmap-Code)
 <hr/>
 
 ### Roadmap with DEFAULT colour theme
