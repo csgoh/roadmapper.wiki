@@ -12,8 +12,9 @@ pip install --upgrade roadmapper
 ### Test the installation
 To verify that the installation works run the following Python code:
 ```python
-from roadmapper.roadmap import Roadmap
-Roadmap.__version__
+from roadmapper import version
+
+version.__version__
 'v0.2.2'
 ```
 ### 
