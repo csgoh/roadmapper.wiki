@@ -1,4 +1,4 @@
-<- Back to Gallery
+[<- Back to Gallery](https://github.com/csgoh/roadmapper/wiki/Gallery#sample-roadmap)
 ```python
 from roadmapper.roadmap import Roadmap
 from roadmapper.timelinemode import TimelineMode
