@@ -1,21 +1,27 @@
 ## Future Enhancements 💡 
 * Unicode, multilingual support
-* Ability to add image as company logo
-* Ability to add custom images to decorate the roadmap
 * Graphical User Interface for non-technical users
 * Ability to add milestones without task
-* Option to display task as rounded box 
-* Show first day of week instead of W1, W2, etc.
 
+
+## v1.0.0 : 2023-01-08
+* Provided options to show first day of week instead of W1, W2, etc. in WEEKLY timeline mode.
+* Provided options to configure font and fill colour for year in the timeline section.
+* Changed `add_timeline()` method parameters. `font`, `font_size` and `font_colour` are now deprecated.
+  * To configure timeline year area, use `year_font`, `year_font_size `and `year_fill_colour`
+  * To configure timlien item area, use `item_font`, `item_font_size `and `item_fill_colour`
+* Provided options to change task appearance in the roadmap. Task can now be displayed rectangular or rounded rectangle or rectangle with arrow head.
+* Ability to add logo to the roadmap.
+* Fix issue with WEEKLY timeline mode
 
 ## v0.2.2 : 2022-12-22
-* Replace problematic pycairo with Pillow library
+* Replaced problematic pycairo with Pillow library
 * Ability to add subtitle text
-* Display vertical grey lines for timelines
-* Display year on top of the timeline
-* Update "Now" marker to ▼ 
+* Option to display vertical grey lines for timelines
+* Year is not displayed on top of the timeline
+* Replaced "Now" marker to ▼ 
 * Auto size surface height
-* Fix defects 
+* Fixed defects 
 
 ## v0.1.1 : 2022-12-05
 * Added colour themes support.
