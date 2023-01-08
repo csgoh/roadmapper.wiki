@@ -36,7 +36,7 @@ Optionally, you could also specify:
 * `colour_theme`: There are currently five colour scheme to choose from, namely: DEFAULT, GREYWOOF, ORANGEPEEL, GREENTURTLE, BLUEMOUNTAIN. Setting colour at component level will over the colour theme settings.
 * `show_marker`: Set the current date marker on or off on the roadmap. Default is set to `True`
 ```python
-my_roadmap = Roadmap(width=500, height=300, colour_theme="BLUEMOUNTAIN", show_marker=True)
+my_roadmap = Roadmap(width=500, height=300, auto_height=True, colour_theme="BLUEMOUNTAIN", show_marker=True)
 ```
 
 <br/>
