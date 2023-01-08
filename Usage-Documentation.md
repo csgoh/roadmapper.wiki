@@ -210,7 +210,7 @@ To add logo, call `add_logo()` method and specify the display position.
 ```python
 my_roadmap.add_logo("matariki-tech-logo.png", position="top-right", width=50, height=50
 ```
-* position can be one of the following values
+* `position` can be one of the following values
   * top-left
   * top-centre
   * top-right
