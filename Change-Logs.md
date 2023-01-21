@@ -1,7 +1,8 @@
 ## Future Enhancements 💡 
 * Unicode, multilingual support
-* Graphical User Interface for non-technical users
 * Ability to add milestones without task
+* Ability to add your own custom colour scheme
+* Graphical User Interface for non-technical users
 
 
 ## v1.0.0 : 2023-01-08
