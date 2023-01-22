@@ -20,7 +20,9 @@ version.__version__
 ### 
 Roadmapper has been tested on the following OSes:
 * Windows 11
+<!---
 * Ubuntu 18.01
 * MacOS Ventura 13.0.1
+--->
 
 
