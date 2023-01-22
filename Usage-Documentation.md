@@ -70,7 +70,7 @@ my_roadmap.set_subtitle(
 Call `set_timeline()` method to configure the roadmap timeline. The timeline changes depending on the mode, start date and number of items to be display on the canvas. Additional parameters can be passed in to configure the font, font size, font colour and fill colour.
 
 Note:
-* Roadmapper uses uses ISO 8601 standard for date representation. All dates must be entered in "YYYY-MM-DD" format.
+* Roadmapper uses ISO 8601 standard for date representation. All dates must be entered in "YYYY-MM-DD" format.
 * `font`, `font_size`, `font_colour`, `fill_colour `are depreciated in v1.0.0. To change timeline font, font size, font colour and fill colour, you have to specify the settings for both **year** and **item** separately:
 
 ```python
