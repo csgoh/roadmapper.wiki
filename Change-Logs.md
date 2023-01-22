@@ -1,9 +1,10 @@
 ## Future Enhancements 💡 
 * Unicode, multilingual support
-* Ability to add milestones without task
-* Ability to add your own custom colour scheme
 * Graphical User Interface for non-technical users
 
+## v1.1.0 : Is in development! Coming soon.🔥 
+* Ability to add your own custom colour scheme
+* Ability to add milestones without task
 
 ## v1.0.0 : 2023-01-08
 * Provided options to show first day of week instead of W1, W2, etc. in WEEKLY timeline mode.
