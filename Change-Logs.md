@@ -1,8 +1,8 @@
 ## Future Enhancements 💡 
-* Unicode, multilingual support
 * Graphical User Interface for non-technical users
 
 ## v1.1.0 : Is in development! Coming soon.🔥 
+* Unicode, multilingual support
 * Ability to add your own custom colour scheme
 * Ability to add milestones without task
 
