@@ -20,10 +20,14 @@ version.__version__
 ### 
 Roadmapper has been tested on the following OSes:
 * Windows 11
-* GNU/Linux (x86_64)
+* Ubuntu 22.04.1 LTS
 * MacOS Ventura 13.1 (Apple silicon)
 
-Note: To run roadmapper in both Linux and MacOS environment, please download arial.ttf from internet and save it in the same folder as your python .py file before executing it.
+Note: 
+* For Ubuntu, run the following commands to install arial font
+  * sudo apt install ttf-mscorefonts-installer
+  * sudo fc-cache -f
+* For MacOS, to run roadmapper, please download arial.ttf from internet and save it in the same folder as your python .py file before executing it.
 
 
 
