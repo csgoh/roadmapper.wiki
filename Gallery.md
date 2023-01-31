@@ -51,3 +51,6 @@
 ![gallery-DEFAULT-generic-monthly.png](https://github.com/csgoh/roadmapper/blob/main/images/gallery/gallery-DEFAULT-generic-monthly.png)
 <hr/>
 
+### Roadmap in Traditional languages
+![gallery-DEFAULT-language.png](https://github.com/csgoh/roadmapper/blob/main/images/gallery/zh_TW-roadmap.png)
+[See the code here](https://github.com/csgoh/roadmapper/wiki/Traditional-Chinese-Roadmap-Code)
