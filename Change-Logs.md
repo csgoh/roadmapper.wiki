@@ -2,9 +2,13 @@
 * Ability to add milestones without task
 * Graphical User Interface for non-technical users
 
-## v1.1.0 : Is in development! Coming soon.🔥 
+If you have great ideas on how to improve Roadmapper, please send me your ideas via [GitHub Discussions](https://github.com/csgoh/roadmapper/discussions). Thanks!
+
+<br/>
+
+## v1.1.0 : 2023-01-31 
 * Unicode, multilingual support
-* Ability to change timeline locale
+* Ability to change timeline locale and labels
 * Ability to add your own custom colour scheme
 
 ## v1.0.0 : 2023-01-08
