@@ -1,4 +1,5 @@
 ## Future Enhancements 💡 
+* Introduce 'with' statement syntax to enable cleaner code.
 * Ability to add milestones without task
 * Graphical User Interface for non-technical users
 
