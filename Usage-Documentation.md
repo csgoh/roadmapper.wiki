@@ -52,7 +52,7 @@ Call `set_title()` method to specify the text to be displayed as title. Optional
 ```python
 my_roadmap.set_title(
     text="My Roadmap", 
-    font="Arial.ttf", 
+    font="arial.ttf", 
     font_size=18, 
     font_colour="Black",
 )
@@ -61,7 +61,7 @@ Call `set_subtitle()` method to specify the text to be display as subtitle. Opti
 ``` python
 my_roadmap.set_subtitle(
     "Matariki Technologies Inc.",
-    font="Arial.ttf", 
+    font="arial.ttf", 
     font_size=12, 
     font_colour="Black",
 )
@@ -79,11 +79,11 @@ my_roadmap.set_timeline(
     start="2022-11-14", 
     number_of_items=6, 
     show_generic_dates=False
-    font="Arial.ttf", 
+    font="arial.ttf", 
     year_font_size=18, 
     year_font_colour="Black"
     year_fill_colour="Lightblue",
-    item_font="Arial.ttf", 
+    item_font="arial.ttf", 
     item_font_size=18, 
     item_font_colour="Black"
     item_fill_colour="Lightblue"
