@@ -145,7 +145,7 @@ Second, save the json file and give it a name. For example, "rainbow.json".
 
 And finally, make a reference in your code as below:
 ```python
-my_roadmap = Roadmap(4100, 2000, colour_theme="rainbow.json", colour_theme="rainbow.json")
+my_roadmap = Roadmap(4100, 2000, colour_theme="rainbow.json")
 ```
 Make sure your .py file and .json file are in the same folder.
 
