@@ -33,7 +33,7 @@ my_roadmap = Roadmap(width=500, height=300)
 In the Roadmap constructor method, specify the roadmap canvas size. The measurement is in pixel.
 Optionally, you could also specify:
 * `auto_height`: Option to let roadmapper to automatically resize the height of the generated roadmap image. Default is set to `True`
-* `colour_theme`: There are currently five colour scheme to choose from, namely: DEFAULT, GREYWOOF, ORANGEPEEL, GREENTURTLE, BLUEMOUNTAIN. Setting colour at component level will over the colour theme settings.
+* `colour_theme`: There are currently five colour scheme to choose from, namely: DEFAULT, GREYWOOF, ORANGEPEEL, GREENTURTLE, BLUEMOUNTAIN. Setting colour at component level will overwrite the colour theme settings.
 * `show_marker`: Set the current date marker on or off on the roadmap. Default is set to `True`
 ```python
 my_roadmap = Roadmap(width=500, height=300, auto_height=True, colour_theme="BLUEMOUNTAIN", show_marker=True)
