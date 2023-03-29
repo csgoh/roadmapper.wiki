@@ -6,6 +6,7 @@
 If you have great ideas on how to improve Roadmapper, please send me your ideas via [GitHub Discussions](https://github.com/csgoh/roadmapper/discussions). Thanks!
 
 <br/>
+
 ## v1.1.1 : Coming Soon! 🔥 
 * De-couple locate from timeline formatting
 
