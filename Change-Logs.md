@@ -8,7 +8,7 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 <br/>
 
 ## v1.1.1 : Coming Soon! 🔥 
-* De-couple locate from timeline formatting
+* De-couple locale from timeline formatting. If you are using non 'en_US' locale, it will not throw error anymore.
 
 ## v1.1.0 : 2023-01-31 
 * Unicode, multilingual support
