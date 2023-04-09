@@ -7,6 +7,10 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 
 <br/>
 
+## v1.2.0 : Coming Soon :fire:
+* Remove absolute font naming dependency. i.e. "arial.ttf"
+* Introduce context management 'with' statement for cleaner code
+
 ## v1.1.1 : 2023-04-02
 * De-couple locale from timeline formatting. If you are using non 'en_US' locale in your machine, it will not throw error anymore. Custom timeline formatting through .json file is still supported.
 
