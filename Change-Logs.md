@@ -14,7 +14,7 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 
 
 ## v1.1.1 : 2023-04-02
-* De-couple locale from timeline formatting. If you are using non 'en_US' locale in your machine, it will not throw error anymore. Custom timeline formatting through .json file is still supported.
+* Fixed [#15](https://github.com/csgoh/roadmapper/issues/15): De-coupled locale from timeline formatting. If you are using non 'en_US' locale in your machine, it will not throw error anymore. Custom timeline formatting through .json file is still supported.
 
 ## v1.1.0 : 2023-01-31 
 * Unicode, multilingual support
