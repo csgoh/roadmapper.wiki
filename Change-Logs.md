@@ -1,5 +1,4 @@
 ## Future Enhancements 💡 
-* Introduce 'with' statement syntax to enable cleaner code.
 * Ability to add milestones without task
 * Graphical User Interface for non-technical users
 
@@ -8,8 +7,11 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 <br/>
 
 ## v1.2.0 : Coming Soon :fire:
-* Remove absolute font naming dependency. i.e. "arial.ttf"
+* Fixed [#20](https://github.com/csgoh/roadmapper/issues/20): Removed absolute font naming dependency. i.e. "arial.ttf"
+* Fixed [#22](https://github.com/csgoh/roadmapper/issues/22): Date argument for add_timeline() method is now pass by keyword argument. e.g. `add_timeline(start="2023-05-16")`
 * Introduce context management 'with' statement for cleaner code
+
+
 
 ## v1.1.1 : 2023-04-02
 * De-couple locale from timeline formatting. If you are using non 'en_US' locale in your machine, it will not throw error anymore. Custom timeline formatting through .json file is still supported.
