@@ -6,7 +6,7 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 
 <br/>
 
-## v1.2.0 : Coming Soon :fire:
+## v1.2.0 : 2023-04-24
 * Fixed [#20](https://github.com/csgoh/roadmapper/issues/20): Removed absolute font naming dependency. i.e. "arial.ttf"
 * Fixed [#22](https://github.com/csgoh/roadmapper/issues/22): The date argument for add_timeline() method is now passed as keyword argument. e.g. `add_timeline(start="2023-05-16")`
 * Introduced the 'with' statement for context management to create cleaner code.
