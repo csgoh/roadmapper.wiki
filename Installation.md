@@ -15,19 +15,19 @@ To verify that the installation works run the following Python code:
 from roadmapper import version
 
 version.__version__
-'v1.1.1'
+'v1.2.0'
 ```
 ### 
 Roadmapper has been tested on the following OSes:
-* Windows 11
-* Ubuntu 22.04.1 LTS
-* MacOS Ventura 13.1 (Apple silicon)
+* Windows
+* Ubuntu
+* OSX
 
 Note: 
 * For Ubuntu, run the following commands to install arial font
   * sudo apt install ttf-mscorefonts-installer
   * sudo fc-cache -f
-* For MacOS, to run roadmapper, please download arial.ttf from internet and save it in the same folder as your python .py file before executing it.
+
 
 
 
