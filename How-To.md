@@ -2,6 +2,7 @@
   
  **Table of contents:**
 - [HOW-TO Guide for Roadmapper](#how-to-guide-for-roadmapper)
+  - [How to use context manager 'with' syntax?](#how-to-use-context-manager-with-syntax)
   - [How to display multiple tasks or activities on the same line?](#how-to-display-multiple-tasks-or-activities-on-the-same-line)
   - [How to display milestone on tasks?](#how-to-display-milestone-on-tasks)
   - [How to show generic dates instead of actual date?](#how-to-show-generic-dates-instead-of-actual-date)
@@ -17,6 +18,31 @@
 
 
 <br/><br/>
+<a id="how-to-use-context-manager-syntax"></a>
+## How to use context manager 'with' syntax?
+Refer to the following example:
+```python
+with Roadmap(1200, 500, show_marker=False, auto_height=True, colour_theme="ORANGEPEEL") as my_roadmap:
+    my_roadmap.set_title("Context Manager Test Roadmap")
+    my_roadmap.set_timeline(TimelineMode.MONTHLY, start="2023-01-01")
+    # To create a group under the roadmap
+    with my_roadmap.add_group("Workstream 1") as group1:
+        # To create a task under the group
+        with group1.add_task("Task 1-A", "2023-01-01", "2023-04-30") as task1:
+            # To create a parallel task to the first task
+            with task1.add_parallel_task("Task 2-B", "2023-05-15", "2023-08-30") as parallel_task1:
+                # To add milestone to the parallel task
+                parallel_task1.add_milestone("Milestone 2", "2023-08-10")
+            # To add milestone to the task
+            task1.add_milestone("Milestone 1", "2023-04-01")
+
+    my_roadmap.draw()
+    my_roadmap.save("images/with_context_manager.png")
+```
+
+
+
+
 <a id="how-to-display-multiple-tasks-or-activities-on-the-same-line"></a>
 ## How to display multiple tasks or activities on the same line?
 To display tasks on the same line as other tasks, call `add_parallel_task()` method as shown below.
