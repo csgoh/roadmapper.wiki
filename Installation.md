@@ -15,7 +15,7 @@ To verify that the installation works run the following Python code:
 from roadmapper import version
 
 version.__version__
-'v1.2.0'
+'v1.2.1'
 ```
 ### 
 Roadmapper has been tested on the following OSes:
@@ -24,7 +24,7 @@ Roadmapper has been tested on the following OSes:
 * OSX
 
 Note: 
-* For Ubuntu, run the following commands to install arial font
+* For Ubuntu, if you wish to use Arial font, run the following commands. However, this is optional. The package will use DejaVuSans font if Arial font has not been installed.
   * sudo apt install ttf-mscorefonts-installer
   * sudo fc-cache -f
 
