@@ -1,10 +1,12 @@
-## Future Enhancements 💡 
-* Ability to add milestones without task
-* Graphical User Interface for non-technical users
-
 If you have great ideas on how to improve Roadmapper, please send me your ideas via [GitHub Discussions](https://github.com/csgoh/roadmapper/discussions). Thanks!
 
 <br/>
+
+## v1.2.1 : 2023-05-27
+* Removed the dependency of Arial font on Linux system. i.e. The following commands to install MSCoreFonts is no longer required.
+  * sudo apt install ttf-mscorefonts-installer
+  * sudo fc-cache -f
+* Code clean up
 
 ## v1.2.0 : 2023-04-24
 * Fixed [#20](https://github.com/csgoh/roadmapper/issues/20): Removed absolute font naming dependency. i.e. "arial.ttf"
