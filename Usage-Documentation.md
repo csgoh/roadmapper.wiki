@@ -35,8 +35,9 @@ Optionally, you could also specify:
 * `auto_height`: Option to let roadmapper to automatically resize the height of the generated roadmap image. Default is set to `True`
 * `colour_theme`: There are currently five colour scheme to choose from, namely: DEFAULT, GREYWOOF, ORANGEPEEL, GREENTURTLE, BLUEMOUNTAIN. Setting colour at component level will overwrite the colour theme settings.
 * `show_marker`: Set the current date marker on or off on the roadmap. Default is set to `True`
+* `painter_type': Set the painter type. The default painter type is 'png'. If you like to save the diagram in SVG format, specify `painter_type="svg"` when creating the Roadmap instance.
 ```python
-my_roadmap = Roadmap(width=500, height=300, auto_height=True, colour_theme="BLUEMOUNTAIN", show_marker=True)
+my_roadmap = Roadmap(width=500, height=300, auto_height=True, colour_theme="BLUEMOUNTAIN", show_marker=True, painter_Type="svg")
 ```
 
 <br/>
