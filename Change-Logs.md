@@ -2,6 +2,12 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 
 <br/>
 
+## v1.3.0 : 2023-07-09
+* Fixed [#39](https://github.com/csgoh/roadmapper/issues/39) Hardcoded text alignment issue
+* Added `set_background_colour()` method.  
+* Added "svg" as a painter type. You can now save the diagram as svg file. You just have to set `painter_type = "svg"` when creating the Roadmap.
+
+
 ## v1.2.1 : 2023-05-27
 * Removed the dependency of Arial font on Linux system. i.e. The following commands to install MSCoreFonts is no longer required.
   * sudo apt install ttf-mscorefonts-installer
