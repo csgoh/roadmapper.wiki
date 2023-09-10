@@ -2,6 +2,10 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 
 <br/>
 
+## v1.3.1 : 2023-08-10
+* Fixed [#61](https://github.com/csgoh/roadmapper/issues/61). Incorrect Group box height due to multiple milestones.
+
+
 ## v1.3.0 : 2023-07-09
 * Fixed [#39](https://github.com/csgoh/roadmapper/issues/39) Hardcoded text alignment issue
 * Added `set_background_colour()` method. See [Usage Documentation](https://github.com/csgoh/roadmap-generator/wiki/Usage-Documentation) for more information.
