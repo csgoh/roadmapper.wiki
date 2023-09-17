@@ -4,7 +4,7 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 
 ## v1.3.2 : 2023-08-10
 * Fixed [#69](https://github.com/csgoh/roadmapper/issues/69). Task bar was not displayed with the correct width.
-* Fixed defect that was introduced with the fixed for [#61](https://github.com/csgoh/roadmapper/issues/61)
+* Fixed defect that was introduced with the fixed for [#61](https://github.com/csgoh/roadmapper/issues/61). The group height got extended even though there are no milestones in the group.
 
 ## v1.3.1 : 2023-08-10
 * Fixed [#61](https://github.com/csgoh/roadmapper/issues/61). Incorrect Group box height due to multiple milestones.
