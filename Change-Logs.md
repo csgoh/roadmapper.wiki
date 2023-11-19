@@ -2,6 +2,9 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 
 <br/>
 
+## v1.4.0 : 2023-11-20
+* Supported finer text alignment for milestone.
+
 ## v1.3.3 : 2023-10-15
 * Fixed SVG output not showing vertical line.
 
