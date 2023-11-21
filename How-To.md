@@ -5,6 +5,7 @@
   - [How to use context manager 'with' syntax?](#how-to-use-context-manager-with-syntax)
   - [How to display multiple tasks or activities on the same line?](#how-to-display-multiple-tasks-or-activities-on-the-same-line)
   - [How to display milestone on tasks?](#how-to-display-milestone-on-tasks)
+  - [How to change milestone text alignment?](#how-to-change-milestone-text-alignment)
   - [How to show generic dates instead of actual date?](#how-to-show-generic-dates-instead-of-actual-date)
   - [How to show current date marker 🔽?](#how-to-show-current-date-marker-)
   - [How to use the built-in colour scheme?](#how-to-use-the-built-in-colour-scheme)
@@ -66,6 +67,31 @@ task.add_milestone("Milestone 1", "2023-05-31")
 <img src="https://github.com/csgoh/roadmapper/blob/main/images/milestone.png" width="550">
 
 Remember to use 'task' instance returned from add_task() method to invoke add_milestone() method. The code example shows a milestone on 31 May 2023 with the label "Milestone 1"
+
+<a id="how-to-change-milestone-text-alignment"></a>
+## How to Change Milestone Text Alignment
+
+To change the text alignment of milestones, use the `text_alignment` parameter within the `add_milestone()` method. This parameter utilizes the `Alignment` class to set the direction and offset for text alignment. The `Alignment` class supports alignment directions (left, right, center, or centre) and offset values in percentage or unit. If no offset value is given, the offset will be 1/2 (50%) of the text width.
+
+Here's an example of how to align milestone text:
+
+```python
+group = roadmap.add_group("Milestone Alignment", text_alignment="left")
+# Group containing each version of left-aligned milestone text
+left_task = group.add_task(
+    "Alignment Example", start_date, "2023-12-31"
+)
+left_task.add_milestone(
+    "default left", "2023-05-01", text_alignment="left"
+)
+left_task.add_milestone(
+    "percent left", "2023-07-01", text_alignment="left:75%"
+)
+left_task.add_milestone(
+    "units left", "2023-11-01", text_alignment="left:10"
+)
+```
+<img src="https://raw.githubusercontent.com/csgoh/roadmapper/main/src/tests/example_roadmaps/MilestoneTextAlignmentUbuntuExample.png" width="550">
 
 <a id="how-to-show-generic-dates-instead-of-actual-date"></a>
 ## How to show generic dates instead of actual date?
