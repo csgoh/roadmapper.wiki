@@ -71,7 +71,7 @@ Remember to use 'task' instance returned from add_task() method to invoke add_mi
 <a id="how-to-change-milestone-text-alignment"></a>
 ## How to Change Milestone Text Alignment
 
-To change the text alignment of milestones, use the `text_alignment` parameter within the `add_milestone()` method. This parameter utilizes the `Alignment` class to set the direction and offset for text alignment. The `Alignment` class supports alignment directions (left, right, center, or centre) and offset values in percentage or unit. If no offset value is given, the offset will be 1/2 (50%) of the text width.
+To change the text alignment of milestones, use the `text_alignment` parameter within the `add_milestone()` method. This parameter can be a string in the format "direction" or "direction:offset", and utilizes the [Alignment](https://github.com/csgoh/roadmapper/blob/main/src/roadmapper/alignment.py) class to set the direction and offset for text alignment. Alignment directions are: left, right, center, or centre. Offset values can be a percentage of text width or units. If no offset value is given, the offset will be 1/2 (50%) of the text width. The type of units is determined by the Painter used during render time (png or svg for example.)
 
 Here's an example of how to align milestone text:
 
