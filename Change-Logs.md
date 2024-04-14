@@ -2,6 +2,11 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 
 <br/>
 
+## v1.5.0 : 2024-04-14
+* Milestone marker is placed/drawn before the text of the task to prevent the marker from obstructing the text. This resolved issue #79. 
+<img width="260" alt="image" src="https://github.com/csgoh/roadmapper/assets/20867152/7da2112b-8c16-4bbe-ab36-050d00eeddca">
+
+
 ## v1.4.0 : 2023-11-20
 * Supported finer text alignment for milestone.
 
