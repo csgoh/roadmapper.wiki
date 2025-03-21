@@ -2,6 +2,10 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 
 <br/>
 
+## v1.5.4: 2025-03-21
+* Fixed residual bug [106](https://github.com/csgoh/roadmapper/issues/106). The milestone jumps to the next timeline item if your timeline mode is weekly.
+
+
 ## v1.5.3: 2025-03-21
 * Fixed residual bug [106](https://github.com/csgoh/roadmapper/issues/106). The marker jumps to the next timeline item if your timeline mode is weekly.
 
