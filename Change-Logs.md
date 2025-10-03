@@ -2,6 +2,9 @@ If you have great ideas on how to improve Roadmapper, please send me your ideas 
 
 <br/>
 
+## v1.5.5: 2025-10-03
+* This resolve isse [113](https://github.com/csgoh/roadmapper/issues/113). The "rounded" styled task box was not render correctly.
+
 ## v1.5.4: 2025-03-21
 * Fixed residual bug [106](https://github.com/csgoh/roadmapper/issues/106). The milestone jumps to the next timeline item if your timeline mode is weekly.
 
